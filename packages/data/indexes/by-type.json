@@ -1,0 +1,55 @@
+{
+  "character": [
+    {
+      "id": "character_luffy",
+      "type": "character",
+      "name": "Monkey D. Luffy"
+    },
+    {
+      "id": "character_test",
+      "type": "character",
+      "name": "test"
+    },
+    {
+      "id": "character_zoro",
+      "type": "character",
+      "name": "Roronoa Zoro"
+    }
+  ],
+  "crew": [
+    {
+      "id": "crew_chapeau_de_paille",
+      "type": "crew",
+      "name": "Chapeau de Paille"
+    }
+  ],
+  "chapter": [
+    {
+      "id": "chapter_test",
+      "type": "chapter",
+      "name": "test"
+    }
+  ],
+  "episode": [],
+  "arc": [],
+  "saga": [],
+  "location": [],
+  "technique": [],
+  "devil-fruit": [
+    {
+      "id": "devil-fruit_test",
+      "type": "devil-fruit",
+      "name": "Gomu Gomu no Mi"
+    }
+  ],
+  "ship": [
+    {
+      "id": "ship_test",
+      "type": "ship",
+      "name": "test"
+    }
+  ],
+  "weapon": [],
+  "alliance": [],
+  "organization": []
+}

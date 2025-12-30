@@ -1,0 +1,14 @@
+{
+  "id": "character_luffy",
+  "type": "character",
+  "appearances": [
+    {
+      "episode": 3,
+      "type": "flashback"
+    },
+    {
+      "episode": 2,
+      "type": "ombre"
+    }
+  ]
+}

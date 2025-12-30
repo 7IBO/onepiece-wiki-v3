@@ -1,0 +1,30 @@
+{
+  "entityId": "character_zoro",
+  "attributes": [
+    {
+      "key": "name",
+      "value": { "fr": "Roronoa Zoro", "en": "Roronoa Zoro" },
+      "chapter": 3
+    },
+    {
+      "key": "bounty",
+      "value": 60000000,
+      "chapter": 234
+    },
+    {
+      "key": "bounty",
+      "value": 120000000,
+      "chapter": 435
+    },
+    {
+      "key": "bounty",
+      "value": 320000000,
+      "chapter": 801
+    },
+    {
+      "key": "title",
+      "value": { "fr": "Chasseur de pirates", "en": "Pirate Hunter" },
+      "chapter": 3
+    }
+  ]
+}

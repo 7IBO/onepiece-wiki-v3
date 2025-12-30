@@ -1,0 +1,80 @@
+{
+  "entityId": "character_luffy",
+  "attributes": [
+    {
+      "key": "name",
+      "value": {
+        "fr": "Monkey D. Luffy"
+      },
+      "chapter": 1
+    },
+    {
+      "key": "bounty",
+      "value": 30000000,
+      "chapter": 96,
+      "validity": "superseded",
+      "validUntil": {
+        "chapter": 234
+      }
+    },
+    {
+      "key": "bounty",
+      "value": 100000000,
+      "chapter": 234,
+      "validUntil": {
+        "chapter": 601
+      },
+      "validity": "superseded"
+    },
+    {
+      "key": "bounty",
+      "value": 300000000,
+      "chapter": 601,
+      "validity": "superseded",
+      "validUntil": {
+        "chapter": 903
+      }
+    },
+    {
+      "key": "bounty",
+      "value": 1500000000,
+      "chapter": 903
+    },
+    {
+      "key": "devilFruit",
+      "itemId": "item-1767056244532-zw2ufwupq",
+      "value": "devil-fruit_test",
+      "validity": "superseded",
+      "chapter": 1,
+      "episode": 1
+    },
+    {
+      "key": "devilFruit",
+      "itemId": "item-1767056244532-zw2ufwupq",
+      "value": "devil-fruit_test",
+      "chapter": 20,
+      "validity": "superseded"
+    },
+    {
+      "key": "devilFruit",
+      "itemId": "item-1767056244532-zw2ufwupq",
+      "value": "devil-fruit_test",
+      "chapter": 50,
+      "episode": 50
+    },
+    {
+      "key": "devilFruit",
+      "itemId": "item-1767056248213-90jvj3vor",
+      "value": "devil-fruit_test",
+      "validity": "superseded"
+    },
+    {
+      "key": "title",
+      "value": {
+        "fr": "Chapeau de paille",
+        "en": "Straw Hat"
+      },
+      "chapter": 1
+    }
+  ]
+}

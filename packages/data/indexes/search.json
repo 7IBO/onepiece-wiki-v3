@@ -1,0 +1,40 @@
+{
+  "monkey d. luffy": [
+    "character_luffy"
+  ],
+  "monkey": [
+    "character_luffy"
+  ],
+  "luffy": [
+    "character_luffy"
+  ],
+  "test": [
+    "character_test",
+    "chapter_test",
+    "ship_test"
+  ],
+  "roronoa zoro": [
+    "character_zoro"
+  ],
+  "roronoa": [
+    "character_zoro"
+  ],
+  "zoro": [
+    "character_zoro"
+  ],
+  "chapeau de paille": [
+    "crew_chapeau_de_paille"
+  ],
+  "chapeau": [
+    "crew_chapeau_de_paille"
+  ],
+  "paille": [
+    "crew_chapeau_de_paille"
+  ],
+  "gomu gomu no mi": [
+    "devil-fruit_test"
+  ],
+  "gomu": [
+    "devil-fruit_test"
+  ]
+}

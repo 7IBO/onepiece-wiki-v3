@@ -1,0 +1,23 @@
+{
+  "name": "@onepiece-wiki/meta",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./index.ts",
+    "./schemas": "./schemas.ts",
+    "./languages": "./languages.ts",
+    "./entity-types": "./entity-types.ts",
+    "./helpers": "./helpers.ts",
+    "./attributes/*": "./attributes/*.ts"
+  },
+  "scripts": {
+    "build": "echo 'No build needed for TypeScript library'",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.7.0",
+    "zod": "^3.24.1"
+  }
+}
